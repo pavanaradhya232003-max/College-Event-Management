@@ -1,0 +1,5 @@
+reg no: cs2101 | name:pavan |dept:cse|email:pavan@gmail.com
+reg no: cs2102 | name:anil  |dept:cse|email:anil@gmail.com
+reg no: cs2103 | name:chethan|detp:cse|email:chethan@gmail.com
+reg no: cs2104 | name:hemanth|dept:cse|email:hemanth@gmail.com
+reg no: cs2105 | name:vinay|dept:cse|email:vinay@gmail.com

@@ -1,0 +1,4 @@
+event id: evt-101 | name:annual tech symposium |category:technical | coordinator:Dr.R.Sharma
+event id: evt-102 | name:inter-college hackothon | category:coding | coordinator:Prof.A.Nair
+event id: evt-103 | name:cultural fest auditions | category:cultural |coordinator: Ms.K.Rao
+EOF 
