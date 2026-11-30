@@ -2,3 +2,5 @@ event id: evt-101 | name:annual tech symposium |category:technical | coordinator
 event id: evt-102 | name:inter-college hackothon | category:coding | coordinator:Prof.A.Nair
 event id: evt-103 | name:cultural fest auditions | category:cultural |coordinator: Ms.K.Rao
 EOF 
+events id: evt-104 | name: debate & public speaking championship|category:literary|coordinator:Prof.S.Menon
+event id : evt-105 | name:campus blood donation & health camp|category:social|coordinator:Dr.P.Hegade
