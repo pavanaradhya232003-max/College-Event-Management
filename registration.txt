@@ -1,0 +1,4 @@
+student name |registration number|event name|registration date
+pavan|cse2101|annual tech symposium|2026-11-30
+anil|cse2102|inter-college hackothon|2026-11-30
+chethan|cse2102|cultural fest auditions|2026-11-30
